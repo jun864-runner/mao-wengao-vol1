@@ -1,0 +1,72 @@
+{
+  "mark": "稳",
+  "kicker": "作战手册 · 毛选方法线 03",
+  "title": "建国以来毛泽东文稿 第1册 · 作战手册",
+  "subtitle": "毛泽东 · 少树敌 / 稳步推进 / 复杂事请示对齐",
+  "description": "《建国以来毛泽东文稿》第1册实战拆书：给一人多岗英语老师与二娃妈妈的新局面稳步推进手册。少树敌、只推一步、复杂事先对齐。",
+  "color": "#6b7a4a",
+  "stats": [
+    "5 张作战页",
+    "团结多数 / 稳步 / 请示对齐",
+    "Markdown + HTML + Mermaid",
+    "原句与改写分开标"
+  ],
+  "hero": {
+    "eyebrow": "新局面 · 先站稳一步",
+    "title": "不四面出击，一周只推进一个新动作",
+    "lead": "《建国以来毛泽东文稿》第1册实战拆书——给一人多岗英语老师与二娃妈妈的稳步推进手册。少树敌、分步骤、复杂事先对齐。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制稳步推进卡",
+      "href": "#/page/content/02-action-cards.md"
+    },
+    "cardTag": "稳步推进",
+    "cardTitle": "团结多数 + 一步推进 + 对齐",
+    "cardDesc": "新班/新规矩/新合作先别急着全改：争取多数，只推一步，复杂事带事实和选项对齐。",
+    "points": [
+      "不四面树敌",
+      "防急性病",
+      "事实+选项"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、少树敌、稳步推进、复杂事对齐与避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 4 张图",
+      "title": "稳步推进四步",
+      "desc": "不四面树敌、防急性病、事实选项对齐、一周一新动作。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "稳步推进卡",
+      "desc": "团结多数、一步推进、事实+选项、定时回复。",
+      "href": "content/02-action-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 实战剧本",
+      "title": "内线/课堂/经营剧本",
+      "desc": "新规矩只推一步，新班稳步建规，复杂事请示对齐。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "文稿第1册版本信息、关键原句与改写边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"新局面\"] --> B[\"团结多数\"]\n  B --> C[\"只推进一步\"]\n  C --> D[\"事实+选项对齐\"]\n  D --> E[\"复盘防急性病\"]",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-action-cards.md\">稳步推进卡</a>，给本周只定 1 个新动作；复杂家长问题先写事实和两个选项再回复。",
+  "sidebarFoot": "稳步推进方法 · 文稿01<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《建国以来毛泽东文稿 第1册》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
